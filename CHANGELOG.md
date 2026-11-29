@@ -10,10 +10,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Squiddle Plushie
 - Strife Portfolio
+- Added new select, move, rotate, copy and paste actions to edit mode
+- Added multiple misc sound effects made by remedyhearts to edit mode
+
 
 ### Changed
 
 - Updated echeladder scroll bar
+- Separated edit mode hotkeys in settings
 
 ### Contributors for this release
 

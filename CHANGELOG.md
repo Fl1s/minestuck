@@ -22,7 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Updated Grist Cache gui texture
+- Updated some gui elements related to Grist Cache/Echeladder/Strife Specibus
 - Echeladder progression animation
 - Some of header textures (grist cache & strife specibus)
 - Laptops can now be picked up
@@ -36,10 +36,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed server tick crash related to kernelsprite dialogue
 - Fixed certain block not being in their relevant tag
 - Fixed items sometimes disappearing when closing the sylladex
+- Fixed a crash when items without grist costs are put in a GristWidget 12000
 
 ### Contributors for this release
 
-- Fl1s, Dweblenod, medsal15, Emma "Dilemma", Cibernet, jwright159, grandioseComputer, Nhezak
+- Dweblenod, Cibernet, Riotmode, kirderf1, medsal15, Caldw3ll, Fl1s, Emma "Dilemma", EnderTurret
 
 ## [1.21.1-1.14.0.1] - 2026-06-01
 

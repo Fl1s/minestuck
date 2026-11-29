@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Strife Portfolio
 - Added new select, move, rotate, copy and paste actions to edit mode
 - Added multiple misc sound effects made by remedyhearts to edit mode
-
+- Land selection screen
 
 ### Changed
 
@@ -34,7 +34,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Computer themes can have custom buttons
 - Anomalocaris hat, alien boppers, and Hood of the Huntress
 - New Cruxite Artifacts (Shears, Disk, Disc)
-- Land selection screen
 - Harlequin outfit
 
 ### Changed

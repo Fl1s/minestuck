@@ -214,10 +214,6 @@ public final class MSPayloads
 		registerPlayToServer(registrar, StrifePackets.SetActiveStrifePacket.ID, StrifePackets.SetActiveStrifePacket.STREAM_CODEC);
 		registerPlayToServer(registrar, StrifePackets.SwapOffhandStrifePacket.ID, StrifePackets.SwapOffhandStrifePacket.STREAM_CODEC);
 		registerPlayToServer(registrar, StrifePackets.SelectAbstrataForCardPacket.ID, StrifePackets.SelectAbstrataForCardPacket.STREAM_CODEC);
-		registerPlayToClient(registrar, GutterUpdatePacket.ID, GutterUpdatePacket.STREAM_CODEC);
-		registerPlayToClient(registrar, TorrentPackets.UpdateClient.ID, TorrentPackets.UpdateClient.STREAM_CODEC);
-		registerPlayToServer(registrar, TorrentPackets.ModifySeeding.ID, TorrentPackets.ModifySeeding.STREAM_CODEC);
-		registerPlayToServer(registrar, TorrentPackets.ModifyLeeching.ID, TorrentPackets.ModifyLeeching.STREAM_CODEC);
 	}
 	
 	private static <T extends MSPacket.PlayToServer> void registerPlayToServer(PayloadRegistrar registrar, CustomPacketPayload.Type<T> type, StreamCodec<? super RegistryFriendlyByteBuf, T> codec)

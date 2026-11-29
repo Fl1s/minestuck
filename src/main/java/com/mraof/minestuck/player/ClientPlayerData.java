@@ -1,8 +1,8 @@
 package com.mraof.minestuck.player;
 
-import javax.annotation.Nullable;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import javax.annotation.Nullable;
 import com.mraof.minestuck.Minestuck;
 import com.mraof.minestuck.MinestuckConfig;
 import com.mraof.minestuck.alchemy.TorrentSession;
@@ -116,7 +116,7 @@ public final class ClientPlayerData
 		return switch(cacheSource)
 		{
 			case PLAYER -> new ClientCache(ClientPlayerData.playerGrist.asImmutable(), ClientRungData.getData(ClientPlayerData.getRung()).gristCapacity());
-			case EDITMODE -> new ClientCache(ClientPlayerData.targetGrist == null ? GristSet.EMPTY : ClientPlayerData.targetGrist.asImmutable(), targetCacheLimit);
+			case EDITMODE -> new ClientCache(ClientPlayerData.targetGrist.asImmutable(), targetCacheLimit);
 		};
 	}
 	

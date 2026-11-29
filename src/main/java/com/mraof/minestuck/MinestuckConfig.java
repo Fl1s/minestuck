@@ -49,6 +49,7 @@ public class MinestuckConfig
 		public final BooleanValue loginSpecibusSelector;
 		public final BooleanValue alchemyIcons;
 		public final BooleanValue npcDialogueTextColors;
+		public final BooleanValue landLiquidRain;
 		public final BooleanValue echeladderPlayerFrameBorders;
 		public final BooleanValue switcherBackground;
 		
@@ -72,6 +73,11 @@ public class MinestuckConfig
 			builder.push("strife");
 			switcherBackground = builder.comment("If true, shades the background while the strife switcher is active.")
 					.define("switcherBackground", false);
+			builder.pop();
+			
+			builder.push("lands");
+			landLiquidRain = builder.comment("If true, it rains the liquid of the land on lands that have a liquid of their own, by giving the rain its color.")
+					.define("landLiquidRain", true);
 			builder.pop();
 		}
 	}

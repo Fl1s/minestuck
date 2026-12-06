@@ -22,10 +22,10 @@ class RecipeGeneratedCostProcess
 {
 	private static final Logger LOGGER = LogManager.getLogger();
 	
-	private final Supplier<Map<Item, List<Pair<RecipeHolder<?>, RecipeInterpreter>>>> lookupMap;
+	private final Map<Item, List<Pair<RecipeHolder<?>, RecipeInterpreter>>> lookupMap;
 	private final Map<Item, GristSet.Immutable> generatedCosts = new HashMap<>();
 	
-	RecipeGeneratedCostProcess(Supplier<Map<Item, List<Pair<RecipeHolder<?>, RecipeInterpreter>>>> lookupMap)
+	RecipeGeneratedCostProcess(Map<Item, List<Pair<RecipeHolder<?>, RecipeInterpreter>>> lookupMap)
 	{
 		this.lookupMap = lookupMap;
 	}
@@ -40,12 +40,12 @@ class RecipeGeneratedCostProcess
 	
 	Set<Item> itemSet()
 	{
-		return lookupMap.get().keySet();
+		return lookupMap.keySet();
 	}
 	
 	void reportPreliminaryLookups(LookupTracker tracker)
 	{
-		for(List<Pair<RecipeHolder<?>, RecipeInterpreter>> recipes : this.lookupMap.get().values())
+		for(List<Pair<RecipeHolder<?>, RecipeInterpreter>> recipes : this.lookupMap.values())
 		{
 			for(Pair<RecipeHolder<?>, RecipeInterpreter> recipe : recipes)
 			{
@@ -82,7 +82,7 @@ class RecipeGeneratedCostProcess
 	
 	private GristSet costFromRecipes(Item item, GeneratorCallback callback)
 	{
-		List<Pair<RecipeHolder<?>, RecipeInterpreter>> recipes = lookupMap.get().getOrDefault(item, Collections.emptyList());
+		List<Pair<RecipeHolder<?>, RecipeInterpreter>> recipes = lookupMap.getOrDefault(item, Collections.emptyList());
 		
 		if(!recipes.isEmpty())
 		{
